@@ -1,6 +1,7 @@
 # Build artifacts
 build/
-dist/
+dist/*
+!dist/NFT Art Generator.exe
 *.spec.bak
 
 # Python

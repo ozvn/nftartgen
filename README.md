@@ -1,3 +1,16 @@
+## İndir (Windows — hazır uygulama)
+
+Python kurmadan çalıştırmak için:
+
+**[dist/NFT Art Generator.exe](dist/NFT%20Art%20Generator.exe)** (~51 MB)
+
+İndirdikten sonra çift tıklayın. İlk açılış birkaç saniye sürebilir.
+
+Kaynaktan çalıştırmak: `pip install -r requirements.txt` → `python main.py`  
+EXE derlemek: `build_exe.bat`
+
+---
+
 You are an expert Python desktop application developer. I want to build a modern, clean, and highly functional NFT Art Generator desktop application using PySide6 (or PyQt6). 
 
 Please write the full implementation across logical files (e.g., main.py, ui_components.py, generator_engine.py) ensuring best practices, error handling, and a highly responsive UI.
